@@ -1,0 +1,363 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trail Explorer | Grade 3 Unit 4: American Indians</title><style>
+:root{--blue:#2563a6;--deep:#163653;--sky:#d9f1fc;--green:#2d9669;--gold:#eaa64a;--cream:#fffdf5;--red:#cf4f48;--purple:#8058b5;--clay:#b8663a}*{box-sizing:border-box}body{margin:0;font-family:'Trebuchet MS',Arial,sans-serif;color:#1c354a;background:linear-gradient(#c9eafa,#eaf7ee 48%,#fff1d8);min-height:100vh}header{text-align:center;padding:30px 12px 20px}h1{font-size:clamp(2rem,5vw,3.3rem);color:var(--deep);margin:0}header p{font-weight:700;color:#256d65}nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:12px;background:#e4f4faed;position:sticky;top:0;z-index:10;box-shadow:0 3px 12px #1233}button{font:inherit;cursor:pointer}nav button,.btn{border:0;border-radius:25px;padding:11px 16px;font-weight:800;background:#c7e1f1;color:var(--deep)}nav button.active,.btn{background:var(--blue);color:white}button:hover{filter:brightness(.96)}button:focus-visible,.click:focus-visible,.reg:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #eaa64a;outline-offset:2px}main{max-width:1000px;margin:auto;padding:22px 16px 60px}.section{display:none}.section.active{display:block}.panel{background:var(--cream);border:3px solid #c5e2e6;border-radius:22px;box-shadow:0 7px 20px #14354a1b;padding:23px;margin-bottom:20px}h2{margin-top:0;color:var(--deep)}h3{color:#256d65}.story{background:#eaf5e8;border-left:6px solid var(--green);border-radius:12px;padding:18px;line-height:1.75;font-size:1.07rem}.tip{background:#e9f4ff;border:2px dashed #7bb6df;border-radius:12px;padding:13px;margin:14px 0;line-height:1.6}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.tile{background:#eff8fb;border:2px solid #b8dce8;border-radius:16px;padding:22px 10px;text-align:center;font-weight:800;cursor:pointer;color:var(--deep)}.tile span{display:block;font-size:2rem;margin-bottom:8px}.progress{height:22px;background:#e2edf2;border-radius:30px;overflow:hidden;margin:14px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,#2d9669,#72c99d);transition:width .3s;color:white;text-align:center;font-size:.8rem;font-weight:800}.stars{font-size:1.2rem;font-weight:800;text-align:center}.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.flash{min-height:240px;max-width:600px;margin:15px auto;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:20px;background:linear-gradient(135deg,#2871b1,#75b9df);color:white;padding:28px;font-size:1.35rem;font-weight:800;cursor:pointer;box-shadow:0 7px 15px #1233}.flash.back{background:linear-gradient(135deg,#24895e,#75cba1);font-size:1.18rem}.center{text-align:center}.btn{margin:5px}.btn.secondary{background:var(--purple)}.btn.green{background:var(--green)}.btn.gold{background:#c9831f}.match-item,.option,.order-item{display:block;width:100%;text-align:left;padding:13px;margin:9px 0;background:white;border:2px solid #c5dce7;border-radius:12px;color:#163653}.match-item.selected{background:#ffebc3;border-color:#eaa64a}.match-item.done,.option.correct{background:#c9f1d9;border-color:#2d9669}.option.wrong{background:#ffdedb;border-color:#c94b47}.feedback{padding:12px;border-radius:12px;margin-top:12px;background:#e6f4fd;font-weight:700;line-height:1.5}.blank{padding:14px;background:#f0f6ec;border-radius:12px;margin:10px 0;line-height:2}.blank input{width:170px;max-width:100%;font:inherit;padding:7px;border:2px solid #a9c5d0;border-radius:8px}.blank input.good{border-color:green;background:#dff7e6}.blank input.bad{border-color:#c94b47;background:#ffe6e3}.memory{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:640px;margin:auto}.mem{min-height:90px;border:2px solid #a9c9db;border-radius:12px;background:#235a85;color:white;font-weight:800;padding:8px;overflow-wrap:anywhere}.mem.open,.mem.done{background:#e3f7e7;color:#163653}.mem.done{opacity:.65}.small{font-size:.9rem;color:#4b6474}.hidden{display:none!important}footer{text-align:center;padding:20px;color:#4b6474}.cert{border:5px double #e3b65b;padding:25px;border-radius:14px;background:#fffaf0;margin:16px 0}.tag{display:inline-block;background:#d9f3e6;border-radius:20px;padding:6px 12px;margin:4px;font-weight:700}
+.subtabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}.subtabs button{border:2px solid #b8dce8;background:#eff8fb;border-radius:20px;padding:8px 13px;font-weight:800;color:var(--deep)}.subtabs button.active{background:var(--deep);color:#fff;border-color:var(--deep)}
+.art{background:#fff;border:3px solid #d5e6ee;border-radius:16px;overflow:hidden;text-align:center}.art svg{width:100%;height:auto;display:block}.art p{margin:0;padding:8px;font-weight:800;color:var(--deep);background:#eef7fa}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:16px 0}.fact{background:#fff;border:2px solid #cfe3ea;border-radius:14px;padding:13px;line-height:1.55}.fact b{display:block;color:#256d65;margin-bottom:4px}
+.ps{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:stretch;margin:14px 0}.ps div{padding:14px;border-radius:12px;line-height:1.5}.ps .p{background:#ffe9e6;border:2px solid #efb3ad}.ps .s{background:#dcf5e5;border:2px solid #98d5b0}.ps .arrow{display:flex;align-items:center;font-size:1.8rem;background:none;padding:0}
+.chip{display:inline-block;background:#fff;border:2px solid #b8dce8;border-radius:20px;padding:5px 12px;font-weight:700;margin:3px;font-size:.92rem}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:.95rem}th,td{border:2px solid #d3e5ec;padding:9px;vertical-align:top;text-align:left;line-height:1.45}th{background:#e1f1f6;color:var(--deep)}
+.mapwrap{background:#e7f5fc;border:2px solid #c0dce8;border-radius:18px;padding:10px}.mapwrap svg{width:100%;height:auto;display:block}.reg{cursor:pointer;stroke:#fff;stroke-width:4;transition:filter .15s,transform .15s}.reg:hover{filter:brightness(.92)}.reg.sel{stroke:#163653;stroke-width:5}.reg.flashbad{animation:shake .4s}.hide-labels .lab{display:none}.lab{pointer-events:none;font-weight:800;font-size:19px;fill:#163653;text-anchor:middle;paint-order:stroke;stroke:#ffffffcc;stroke-width:4px}.num{pointer-events:none}
+.target{font-size:1.5rem;font-weight:800;color:var(--deep);text-align:center;margin:10px 0}
+.buckets{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}.bucket{border:3px solid #c5dce7;border-radius:14px;padding:10px;background:#fff;min-height:110px;text-align:left;color:var(--deep);font-weight:800}.bucket small{display:block;font-weight:600;margin-top:6px;line-height:1.4}.bucket:hover{filter:brightness(.97)}.cluebox{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}.clue{background:#fff;border:2px solid #b8dce8;border-radius:12px;padding:10px 13px;font-weight:700;max-width:330px;text-align:left;color:var(--deep)}.clue.selected{background:#ffebc3;border-color:#eaa64a}
+.vs{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;margin-bottom:14px}.vs select{font:inherit;padding:9px;border-radius:10px;border:2px solid #a9c5d0;background:#fff;font-weight:700}
+.stmt{background:#fff;border:2px solid #cfe3ea;border-radius:14px;padding:12px;margin:10px 0}.stmt p{margin:0 0 8px;font-weight:700}.stmt .row{display:flex;gap:8px;flex-wrap:wrap}.stmt .row button{flex:1;min-width:120px;border:2px solid #b8dce8;background:#eff8fb;border-radius:10px;padding:9px;font-weight:800;color:var(--deep)}.stmt .row button.correct{background:#c9f1d9;border-color:#2d9669}.stmt .row button.wrong{background:#ffdedb;border-color:#c94b47}
+.sound{background:#c9831f}.confetti{position:fixed;top:-20px;font-size:1.6rem;pointer-events:none;z-index:50;animation:fall 2.2s linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(540deg);opacity:.2}}@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.namebox{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin:10px 0}.namebox input{font:inherit;padding:9px;border:2px solid #a9c5d0;border-radius:10px;width:230px;max-width:100%}
+.check{display:flex;gap:8px;align-items:center;padding:6px 0;font-weight:700}.check input{width:22px;height:22px}
+@media(max-width:650px){.grid2,.grid3{grid-template-columns:1fr}.ps{grid-template-columns:1fr}.ps .arrow{justify-content:center;transform:rotate(90deg)}.panel{padding:17px}.memory{grid-template-columns:repeat(3,1fr)}.buckets{grid-template-columns:1fr 1fr}nav button{padding:9px 11px;font-size:.9rem}.lab{font-size:24px}th,td{padding:6px;font-size:.85rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{nav,.btn,.noprint{display:none!important}.section{display:none!important}.section.printme{display:block!important}.panel{break-inside:avoid;box-shadow:none}body{background:white}}
+</style></head><body><header><h1>🏹 Trail Explorer 🌎</h1><p>Grade 3 • Unit 4: American Indian Cultures Big Ideas</p></header><nav id="nav" aria-label="Sections"></nav><main>
+
+<section id="home" class="section active"><div class="panel"><h2>👋 Welcome, Trail Explorer!</h2><div class="story">I'm <b>Scout the Trail Explorer</b>! Over 500 years ago, before Europeans arrived, American Indians already lived all across North America. We will visit <b>six regions</b>, see how people used their environment for <b>food, clothing, and shelter</b>, and learn how American Indians still share their cultures today. Read, practice, play, and earn your Trail Master certificate!</div><div class="namebox"><label for="nameinput"><b>Your name:</b></label><input id="nameinput" placeholder="Type your name for the certificate" maxlength="40"></div><div class="stars" id="stars">⭐ Stars earned: 0 / 55</div><div class="progress"><div class="bar" id="homebar"></div></div><div id="badges" class="center"></div></div>
+<div class="panel"><h2>🗺️ Choose your adventure</h2><div id="tiles" class="tiles"></div></div>
+<div class="panel"><h2>✅ Test-Day Checklist</h2><p>Tick each one when you can do it without peeking!</p><div id="checklist"></div></div></section>
+
+<section id="learn" class="section"><div class="panel"><h2>📖 Learn the Big Ideas</h2><div class="subtabs" id="subtabs"></div><div id="learnbody"></div><div class="center noprint"><button class="btn sound" id="speak">🔊 Read this page to me</button><button class="btn secondary" id="stopspeak">⏹ Stop</button></div></div></section>
+
+<section id="map" class="section"><div class="panel"><h2>📍 Region Map Explorer</h2><p>Tap a region to see its secrets. Then try the Map Challenge!</p><div class="mapwrap"><svg id="mapsvg" viewBox="0 0 800 520" role="img" aria-label="Simplified map of the six American Indian regions of North America"></svg></div><div class="feedback" id="mapinfo" aria-live="polite">Tap a region on the map to start exploring.</div><div class="center"><button class="btn green" id="mapchallenge">🎯 Start Map Challenge</button><button class="btn secondary" id="mapexplore">🔍 Back to Explore (show names)</button></div><div id="maptarget" class="target"></div><p class="small">This is a simplified study map with approximate shapes. Use your classroom map to practice exact locations. The Plains are in the middle, the Arctic is in the far north, and the Southeast is where we live!</p></div></section>
+
+<section id="flashcards" class="section"><div class="panel"><h2>🃏 Flashcard Explorer</h2><p>Read the question. Think of your answer, then tap the card to flip it.</p><div class="flash click" id="flash" role="button" tabindex="0"></div><div class="center"><p id="flashcount"></p><button class="btn" id="prev">← Previous</button><button class="btn" id="next">Next →</button><button class="btn secondary" id="shuffle">Shuffle</button></div></div></section>
+
+<section id="match" class="section"><div class="panel"><h2>🔗 Match the Big Ideas</h2><p>Choose a word on the left, then its matching meaning on the right.</p><div class="grid2"><div><h3>Word</h3><div id="left"></div></div><div><h3>Meaning</h3><div id="right"></div></div></div><p id="matchstat" class="stars"></p><button class="btn secondary" id="matchreset">New Matching Game</button></div></section>
+
+<section id="sort" class="section"><div class="panel"><h2>🧺 Clue Sort Challenge</h2><p>Tap a clue, then tap the region it belongs to. Think about the <b>environment</b> and what people did about it!</p><div id="cluebox" class="cluebox"></div><div id="buckets" class="buckets"></div><div id="sortfeedback" class="feedback" aria-live="polite">Pick a clue to begin.</div><div class="center"><button class="btn secondary" id="sortreset">New Clues</button></div></div></section>
+
+<section id="blanks" class="section"><div class="panel"><h2>✏️ Fill in the Missing Words</h2><p>Use your Big Ideas vocabulary. Spelling counts, but capital letters do not.</p><div id="blanksarea"></div><button class="btn green" id="blankscheck">Check My Answers</button><button class="btn secondary" id="blanksreset">Try Again</button><div id="blanksfeedback" class="feedback hidden"></div></div></section>
+
+<section id="detective" class="section"><div class="panel"><h2>🔍 Artifact Detective</h2><p>Historians study <b>artifacts</b> (objects) to learn about the past. Look at the picture. Which region does it belong to?</p><div class="progress"><div id="detbar" class="bar"></div></div><div id="detarea"></div></div></section>
+
+<section id="compare" class="section"><div class="panel"><h2>⚖️ Compare &amp; Contrast Lab</h2><p>Pick two regions. See what is <b>the same</b> and what is <b>different</b>. Your worksheet asks for 3 and 3!</p><div class="vs"><select id="selA" aria-label="First region"></select><b>vs.</b><select id="selB" aria-label="Second region"></select></div><div id="cmpout"></div></div>
+<div class="panel"><h2>🎲 Same or Different? Challenge</h2><p>For each clue, choose: <b>Only the first region</b>, <b>Both</b>, or <b>Only the second region</b>.</p><div id="vennarea"></div><div class="center"><button class="btn secondary" id="vennnew">New Round</button></div></div></section>
+
+<section id="quiz" class="section"><div class="panel"><h2>🧠 Super Trail Quiz</h2><p>15 questions. Score 80% or more to earn the star!</p><div class="progress"><div id="quizbar" class="bar"></div></div><div id="quizarea"></div></div></section>
+
+<section id="memory" class="section"><div class="panel"><h2>🧩 Memory Match</h2><p>Flip two cards to find a matching pair, like a region and its shelter!</p><p id="memstat" class="center"></p><div class="memory" id="memorygrid"></div><div class="center"><button class="btn secondary" id="memreset">New Game</button></div></div></section>
+
+<section id="boss" class="section"><div class="panel"><h2>🏆 Trail Master Challenge</h2><p>Answer 10 questions. Earn at least 80% to unlock your certificate. Questions change every time!</p><div class="progress"><div class="bar" id="bossbar"></div></div><div id="bossarea"></div></div></section>
+</main><footer>Made for curious Grade 3 learners • American Indian Cultures before European contact • Learn, practice, and explore!</footer>
+<script>
+/* ---------- ART (inline pictures, no external files) ---------- */
+const ART={
+igloo:`<svg viewBox="0 0 200 140" role="img" aria-label="Igloo made of snow blocks"><rect width="200" height="140" fill="#cfe8f7"/><circle cx="165" cy="26" r="12" fill="#fff6c8"/><rect y="105" width="200" height="35" fill="#fff"/><path d="M35 112A65 62 0 0 1 165 112Z" fill="#f2faff" stroke="#6f9db8" stroke-width="3"/><path d="M42 92H158M52 72H148M68 54H132M60 112V92M95 112V92M130 112V92M82 92V72M118 92V72M100 72V54" stroke="#9cbfd3" stroke-width="2" fill="none"/><path d="M82 112V102A16 16 0 0 1 114 102V112Z" fill="#5d7f96"/></svg>`,
+plank:`<svg viewBox="0 0 200 140" role="img" aria-label="Plank house made of cedar boards"><rect width="200" height="140" fill="#cde9f5"/><rect y="110" width="200" height="30" fill="#6fae7a"/><g fill="#2f7a4b"><path d="M10 112l14-48 14 48z"/><path d="M165 112l14-52 14 52z"/></g><rect x="40" y="72" width="120" height="40" fill="#b98a55"/><path d="M34 74L100 46 166 74Z" fill="#8d6238"/><path d="M52 72V112M64 72V112M76 72V112M88 72V112M112 72V112M124 72V112M136 72V112M148 72V112" stroke="#8d6238" stroke-width="2"/><ellipse cx="100" cy="102" rx="9" ry="10" fill="#3d2a1a"/></svg>`,
+pueblo:`<svg viewBox="0 0 200 140" role="img" aria-label="Pueblo with stacked clay rooms on a cliff"><rect width="200" height="140" fill="#f9dcb0"/><path d="M0 140V60L30 50 50 70 60 140Z" fill="#a8663a"/><path d="M150 140V70L180 55 200 70V140Z" fill="#a8663a"/><rect x="55" y="98" width="95" height="36" fill="#d9a56b"/><rect x="72" y="72" width="65" height="26" fill="#e0b078"/><rect x="92" y="48" width="30" height="24" fill="#e8bd88"/><g fill="#5a3320"><rect x="66" y="112" width="12" height="22"/><rect x="118" y="112" width="12" height="22"/><rect x="84" y="82" width="10" height="16"/><rect x="108" y="82" width="10" height="16"/><rect x="101" y="56" width="10" height="16"/></g><path d="M138 98L152 134M146 98L160 134M140 106H152M144 118H156" stroke="#7a4a2a" stroke-width="3"/></svg>`,
+teepee:`<svg viewBox="0 0 200 140" role="img" aria-label="Teepee made from poles and buffalo hides"><rect width="200" height="140" fill="#cfe8f7"/><rect y="108" width="200" height="32" fill="#d8c36d"/><path d="M0 108q20-10 40 0t40 0 40 0 40 0 40 0" fill="none" stroke="#b9a54f" stroke-width="3"/><path d="M100 28L45 118H155Z" fill="#e8c48b" stroke="#8f6a35" stroke-width="3"/><path d="M100 28L88 8M100 28L112 8M100 28L98 6" stroke="#6b4a24" stroke-width="3"/><path d="M100 28L100 118M72 72Q100 80 128 72" stroke="#c49a5c" stroke-width="2" fill="none"/><path d="M100 70L84 118H116Z" fill="#4b3320"/></svg>`,
+longhouse:`<svg viewBox="0 0 200 140" role="img" aria-label="Longhouse with a rounded roof built from trees"><rect width="200" height="140" fill="#d3ecf2"/><rect y="112" width="200" height="28" fill="#79a85e"/><g fill="#3a7d45"><circle cx="20" cy="82" r="20"/><rect x="17" y="90" width="6" height="24" fill="#6b4a2a"/><circle cx="182" cy="80" r="22"/><rect x="179" y="90" width="6" height="24" fill="#6b4a2a"/></g><path d="M38 114V88Q100 20 162 88V114Z" fill="#a9794a" stroke="#6e4a26" stroke-width="3"/><path d="M52 100Q100 40 148 100M70 108Q100 62 130 108" fill="none" stroke="#8a5f35" stroke-width="2"/><path d="M92 114V96A8 8 0 0 1 108 96V114Z" fill="#3d2a1a"/></svg>`,
+chickee:`<svg viewBox="0 0 200 140" role="img" aria-label="Chickee with a thatch roof and open sides, built on poles"><rect width="200" height="140" fill="#d6f0f5"/><rect y="104" width="200" height="36" fill="#7fc2dd"/><path d="M0 116q25-8 50 0t50 0 50 0 50 0" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><g stroke="#6b4a2a" stroke-width="6"><path d="M52 78V120M80 78V122M120 78V122M148 78V120"/></g><rect x="44" y="72" width="112" height="8" fill="#9a7040"/><g stroke="#6b4a2a" stroke-width="5"><path d="M56 72V40M144 72V40"/></g><path d="M30 46L100 14 170 46Z" fill="#d9b562" stroke="#9a7a30" stroke-width="3"/><path d="M45 44L52 38M65 36L70 30M90 26L94 20M110 24L112 18M135 34L140 28M155 42L160 36M60 44H140" stroke="#b8923f" stroke-width="2" fill="none"/><g fill="#3a7d45"><path d="M10 100q8-30 24-34-12 14-10 34z"/><path d="M186 100q-8-30-24-34 12 14 10 34z"/></g></svg>`,
+wattle:`<svg viewBox="0 0 200 140" role="img" aria-label="Wattle and daub house with sticks and mud walls and a thatch roof"><rect width="200" height="140" fill="#d3e8f5"/><path d="M0 100L40 52 80 90 120 44 170 96 200 76V140H0Z" fill="#7aa38f"/><rect y="112" width="200" height="28" fill="#79a85e"/><rect x="50" y="72" width="100" height="42" fill="#c9a27a"/><rect x="50" y="72" width="48" height="42" fill="#c9a27a" stroke="#6b4a2a" stroke-width="2"/><path d="M58 72V114M68 72V114M78 72V114M88 72V114M50 82H98M50 94H98M50 104H98" stroke="#6b4a2a" stroke-width="3"/><path d="M40 76L100 34 160 76Z" fill="#d9b562" stroke="#9a7a30" stroke-width="3"/><path d="M60 68L100 42 140 68" fill="none" stroke="#b8923f" stroke-width="2"/><rect x="116" y="88" width="16" height="26" fill="#4b3320"/></svg>`,
+irrigation:`<svg viewBox="0 0 200 140" role="img" aria-label="Ditches carrying river water to farm fields"><rect width="200" height="140" fill="#f6e2b8"/><rect x="0" y="0" width="30" height="140" fill="#7fc2dd"/><path d="M30 34H200M30 70H200M30 106H200" stroke="#5aa8d0" stroke-width="7"/><g fill="#5fa05a"><rect x="48" y="40" width="140" height="22" rx="6"/><rect x="48" y="76" width="140" height="22" rx="6"/><rect x="48" y="112" width="140" height="20" rx="6"/></g><g fill="#e9c24a"><circle cx="70" cy="50" r="5"/><circle cx="100" cy="50" r="5"/><circle cx="130" cy="50" r="5"/><circle cx="160" cy="50" r="5"/><circle cx="70" cy="87" r="5"/><circle cx="100" cy="87" r="5"/><circle cx="130" cy="87" r="5"/><circle cx="160" cy="87" r="5"/></g></svg>`
+};
+/* ---------- DATA ---------- */
+const KEYS=['arctic','northwest','southwest','plains','northeast','southeast'];
+const R={
+arctic:{name:'Arctic',emoji:'❄️',color:'#cfeaf7',who:'the Inuit people',art:'igloo',shelterName:'Igloo',
+ where:'The Arctic region is the area near the North Pole. The Inuit were believed to be the last indigenous people to arrive in North America.',
+ env:'Very cold! Below freezing most of the year. Mostly ice and snow, and very few plants grow.',food:'Hunting was the main source of food: polar bears, elk, fish, whales, and seals. Berries and roots were gathered in warmer months.',clothing:'Hides and furs of animals. Polar bear skins made heavy, warm coats. Seal skins made waterproof clothing.',shelter:'Igloos made from blocks of snow and ice were permanent homes. In warmer months, tents made from animal hides were used while hunting.',
+ envS:'Freezing cold, ice and snow, few plants',foodS:'Hunted polar bears, elk, fish, whales, seals; gathered berries',clothS:'Polar bear skin coats, waterproof seal skin',shelS:'Igloo (snow and ice); hide tents when hunting',home:'Permanent',
+ problem:'It is freezing and very few plants grow.',solution:'Hunt animals for food, wear thick hides and furs, and build igloos from snow and ice.'},
+northwest:{name:'Northwest',emoji:'🌲',color:'#bfe3c4',who:'peoples who settled along the Pacific Ocean',art:'plank',shelterName:'Plank house',
+ where:'The Northwest settled along the Pacific Ocean. It is the southern part of Alaska down through Canada, Washington, and Oregon.',
+ env:'Life centered around water: the Pacific Ocean and many rivers. Mild and rainy, with big forests full of cedar trees.',food:'Lots of fish! Salmon was the most popular. They also hunted seals and sea otters. Deer, nuts, berries, and roots came from the forests.',clothing:'Skins and furs from hunted animals. Cedar tree bark was also used. Clothing had to repel (keep out) water.',shelter:'Plank houses built from cedar. They were permanent, very large, and several families lived together in one. Cedar also made canoes.',
+ envS:'Mild and rainy, big cedar forests, ocean and rivers',foodS:'Salmon, seals, sea otters, deer, nuts, berries',clothS:'Animal skins and furs, cedar bark (water-repelling)',shelS:'Plank house of cedar (many families)',home:'Permanent',
+ problem:'It rains a lot, and people needed to stay dry.',solution:'Use cedar trees for big plank houses and canoes, and make clothing that repels water.'},
+southwest:{name:'Southwest',emoji:'🌵',color:'#f6d7a0',who:'the Pueblo and Hopi people',art:'pueblo',shelterName:'Pueblo',
+ where:'The Southwest includes what is today California, Arizona, New Mexico, and the nation of Mexico. The dry climate brought many challenges.',
+ env:'Very different from other regions! The north is cool and mountainous (and rainy). The south is hot, dry desert. Most people lived near rivers to be close to water.',food:'Farmers! They settled in permanent villages near their fields and used irrigation to grow melons, beans, and corn. They also hunted deer and raised sheep.',clothing:'Cool clothing made of cotton they grew. Deer skins for cooler clothes and wool from sheep for warm clothes.',shelter:'Pueblos: multi-story houses made of stone, mud, and clay, built into the sides of cliffs and mountains. They were permanent.',
+ envS:'Hot, dry desert in the south; cool and mountainous in the north',foodS:'Farmed melons, beans, corn using irrigation; hunted deer; raised sheep',clothS:'Cotton, sheep wool, deer skins',shelS:'Pueblo of stone, mud, clay in cliffs',home:'Permanent',
+ problem:'There is very little rain in the desert.',solution:'Live near rivers, dig irrigation ditches to bring water to crops, and build pueblos from stone, mud, and clay.'},
+plains:{name:'Plains',emoji:'🌾',color:'#f6e7a6',who:'the Pawnee, Lakota Sioux, and Cheyenne',art:'teepee',shelterName:'Teepee',
+ where:'The Plains are in the middle of what is today the United States. The Great Plains is the wide area between the Mississippi River and the Rocky Mountains.',
+ env:'Flat grassland with very few trees, cool and dry with little rain. Very windy! Millions of buffalo lived here.',food:'Buffalo was the main source of food. People also planted small farms. They hunted buffalo on foot first, and later on horses.',clothing:'Buffalo hides made clothes and moccasins. Deer skins too. Every part of the buffalo was used!',shelter:'Teepees made from wooden poles and buffalo hides. Plains tribes were nomadic, which means they moved a lot to follow the herds. Teepees were easy to pack up and move.',
+ envS:'Flat, grassy, windy, few trees, little rain',foodS:'Buffalo (main food), small farms',clothS:'Buffalo hides, deer skins, moccasins',shelS:'Teepee of poles and buffalo hides (easy to move)',home:'Nomadic (moved often)',
+ problem:'Buffalo herds move around, and there are very few trees for building.',solution:'Follow the buffalo and live in teepees that are easy to pack up and move.'},
+northeast:{name:'Northeast',emoji:'🍂',color:'#d9cbef',who:'the Iroquois (the Eastern Woodlands)',art:'longhouse',shelterName:'Longhouse',
+ where:'The Northeast was home to the Iroquois tribe. Because of all the forests, the people were known as the Eastern Woodlands.',
+ env:'Heavily forested with large trees. All four seasons: cold winters, warm springs, hot summers, and cool falls. Plenty of rain.',food:'Good weather in spring, summer, and fall was perfect for growing corn, squash, beans, and pumpkins. They also hunted deer, turkey, fish, and whales.',clothing:'It changed with the seasons: heavy animal furs in winter, lighter animal skins in summer.',shelter:'Longhouses built from forest trees, with rounded, dome-shaped roofs. They were permanent and several families lived together in one.',
+ envS:'Heavy forests, four seasons, plenty of rain',foodS:'Corn, squash, beans, pumpkins; deer, turkey, fish, whales',clothS:'Heavy furs in winter, light skins in summer',shelS:'Longhouse of forest trees (many families)',home:'Permanent',
+ problem:'Winters are cold and the weather changes with the seasons.',solution:'Use the forest trees to build strong longhouses and wear heavy furs in winter and lighter skins in summer.'},
+southeast:{name:'Southeast',emoji:'🌴',color:'#f5bdb4',who:'the Seminole, Creek, and Cherokee nations',art:'chickee',shelterName:'Chickee (and wattle and daub)',
+ where:'The Southeast is where we live today! The Seminole, Creek, and Cherokee nations called it home.',
+ env:'Tall mountains in the north and flat land near the coast. Plenty of rain all year, and warm all year except for a few winter days.',food:'Farming was very important: corn, beans, and squash. Whitetail deer were hunted for meat. Rivers and the ocean gave lots of fish.',clothing:'Whitetail deerskin was the main clothing, even moccasins. Bear fur made winter coats. They used plants to dye clothes.',shelter:'Two permanent types, both with thatch roofs. Chickees: open sides, built on poles, near the coast. Wattle and daub: branches and twigs covered with mud and clay, closer to the mountains.',
+ envS:'Mountains in the north, coastal plains, warm, lots of rain',foodS:'Corn, beans, squash; whitetail deer; fish',clothS:'Whitetail deerskin, moccasins, bear fur, plant dyes',shelS:'Chickee on poles, or wattle and daub; thatch roofs',home:'Permanent',
+ problem:'It rains a lot and the ground gets wet.',solution:'Build chickees on poles with open sides and thatch roofs that keep out rain, or use wattle and daub walls.'}
+};
+const flashData=[
+["What does indigenous mean?","The first people to live in a place."],
+["What is culture?","A shared way of life: foods, clothing, shelters, languages, and customs."],
+["Name the six American Indian regions.","Arctic, Northwest, Southwest, Plains, Northeast, and Southeast."],
+["Which region is near the North Pole?","The Arctic."],
+["Who are the American Indians of the Arctic?","The Inuit people."],
+["What was the Arctic environment like?","Freezing cold, ice and snow, very few plants."],
+["What did the Inuit eat?","Hunted animals: polar bears, elk, fish, whales, seals. Berries in warm months."],
+["Why did the Inuit wear seal skin?","Seal skin is waterproof."],
+["What did the Inuit live in?","Permanent igloos made of snow and ice. Hide tents when hunting."],
+["Which region ate lots of salmon?","The Northwest."],
+["What was the Northwest environment like?","Mild and rainy, with big cedar forests, near the Pacific Ocean."],
+["What did Northwest people build from cedar?","Plank houses and canoes."],
+["Why did Northwest clothing need to repel water?","It rains a lot there."],
+["Which region has a hot, dry desert?","The Southwest."],
+["What is irrigation?","Ditches dug to make water flow to a specific place, like crops."],
+["What crops did the Southwest grow?","Melons, beans, and corn."],
+["What is a pueblo?","A multi-story home of stone, mud, and clay built into cliffs."],
+["Why did Southwest people live near rivers?","To be close to water for drinking and farming."],
+["Where are the Great Plains?","In the middle of the U.S., between the Mississippi River and the Rocky Mountains."],
+["What does nomadic mean?","Moving from place to place, like following buffalo herds."],
+["What was the main food of the Plains?","Buffalo."],
+["Why were teepees good for the Plains?","They were easy to pack up and move as people followed the herds."],
+["How much of the buffalo did people use?","Every part: food, clothes, shelter, tools."],
+["Which region was home to the Iroquois?","The Northeast (the Eastern Woodlands)."],
+["What is a longhouse?","A permanent house built from forest trees where several families lived."],
+["How did Northeast clothing change?","Heavy furs in winter, lighter skins in summer."],
+["Which region do we live in today?","The Southeast."],
+["What is a chickee?","An open-sided house on poles with a thatch roof, built to keep out water."],
+["What is wattle and daub?","Walls of branches and twigs (wattle) covered with mud and clay (daub)."],
+["What is a thatch roof?","A thick roof of grass, straw, and leaves that keeps rain out."],
+["What animal gave the Southeast food and clothing?","The whitetail deer."],
+["What is oral history?","Retelling stories from the past. It passes them down through generations."],
+["How do American Indians keep traditions alive?","Through music, art, and storytelling."],
+["Do American Indians still live in the U.S. today?","Yes! They have many different tribes and nations with different cultures."]
+];
+const pairs=[["Igloo","Permanent home of snow and ice blocks (Arctic)"],["Plank house","Large cedar home for several families (Northwest)"],["Pueblo","Multi-story home of stone, mud, and clay (Southwest)"],["Teepee","Easy-to-move home of poles and buffalo hides (Plains)"],["Longhouse","Dome-roofed forest-wood home (Northeast)"],["Chickee","Open-sided home on poles (Southeast)"],["Irrigation","Ditches that bring water to crops"],["Oral history","Retelling stories from the past"]];
+const blanks=[
+["The first people to live in a place are called ______ people.",["indigenous"]],
+["The American Indians of the Arctic are called the ______.",["inuit"]],
+["The Inuit built permanent homes called ______ from snow and ice.",["igloo","igloos"]],
+["The ______ region is best known for eating salmon.",["northwest"]],
+["Plank houses and canoes were made from ______ trees.",["cedar"]],
+["In the deserts of the ______ region, people learned to live with little rain.",["southwest"]],
+["Pueblos were made of stone, mud, and ______.",["clay"]],
+["Ditches that bring water to crops are called ______.",["irrigation"]],
+["Plains tribes were ______, which means they moved to follow the buffalo.",["nomadic"]],
+["Plains people lived in ______ made of poles and buffalo hides.",["teepee","teepees","tepee","tepees","tipi","tipis"]],
+["The Northeast people lived in permanent ______ built from forest trees.",["longhouse","longhouses"]],
+["Open-sided homes on poles in the Southeast are called ______.",["chickee","chickees"]],
+["Retelling stories from the past is called oral ______.",["history"]]
+];
+const clues=[
+["I wear heavy coats made from polar bear skin.","arctic"],["My home is built from blocks of snow and ice.","arctic"],["The ground is frozen and very few plants grow here.","arctic"],
+["I eat lots of salmon.","northwest"],["My home is a plank house made of cedar.","northwest"],["It rains a lot here, so my clothes keep out water.","northwest"],
+["I dig ditches to bring water to my crops.","southwest"],["My home is a pueblo of stone, mud, and clay.","southwest"],["Parts of my land are hot, dry desert.","southwest"],
+["I follow the buffalo herds.","plains"],["My home is a teepee that is easy to pack up.","plains"],["I live on flat, windy grassland with very few trees.","plains"],
+["My home is a longhouse with a dome-shaped roof.","northeast"],["I am called an Eastern Woodlands person because of all the forests.","northeast"],["I wear heavy furs in winter and lighter skins in summer.","northeast"],
+["My home is a chickee built on poles.","southeast"],["I use whitetail deer for food and clothing.","southeast"],["My walls are made of wattle and daub.","southeast"]
+];
+const ALL=KEYS;
+const tags=[
+["permanent","lived in permanent homes",["arctic","northwest","southwest","northeast","southeast"]],
+["nomadic","moved from place to place to follow animals",["plains"]],
+["farming","farmed to grow some of their food",["southwest","plains","northeast","southeast"]],
+["fishing","caught fish for food",["arctic","northwest","northeast","southeast"]],
+["salmon","ate lots of salmon",["northwest"]],
+["seals","hunted seals",["arctic","northwest"]],
+["buffalo","depended on buffalo for food and clothing",["plains"]],
+["deer","used deer for food or clothing",["northwest","southwest","plains","northeast","southeast"]],
+["woodhomes","built permanent homes from trees",["northwest","northeast","southeast"]],
+["cedar","used cedar trees",["northwest"]],
+["shared","built long homes where several families lived together",["northwest","northeast"]],
+["clay","built homes using mud, clay, or stone",["southwest","southeast"]],
+["thatch","used thatch roofs made of grass, straw, and leaves",["southeast"]],
+["ice","built homes from snow and ice",["arctic"]],
+["desert","lived in a land with hot, dry desert",["southwest"]],
+["flat","lived on flat grassland with very few trees",["plains"]],
+["forests","lived in lands with big forests",["northwest","northeast"]],
+["skins","used animal skins for clothing",ALL],
+["hunting","hunted animals for food",ALL],
+["cotton","made clothes from cotton or wool",["southwest"]],
+["waterproof","needed clothing that keeps out water",["arctic","northwest"]],
+["tents","used tents made from animal hides",["arctic","plains"]],
+["furs","wore heavy animal furs in winter",["arctic","northeast","southeast"]],
+["moccasins","made moccasins",["plains","southeast"]],
+["boats","made canoes or boats from trees",["northwest","northeast"]],
+["dye","used plants to dye (color) clothes",["southeast"]],
+["irrigation","dug irrigation ditches for crops",["southwest"]]
+];
+const bank=[
+{q:"Which region is the closest to the North Pole?",o:["Arctic","Southwest","Plains","Southeast"],a:0,x:"The Arctic is the area near the North Pole."},
+{q:"What are the American Indians of the Arctic called?",o:["Iroquois","Inuit","Hopi","Cherokee"],a:1,x:"The Inuit people lived in the Arctic."},
+{q:"Why did the Inuit rely on hunting for food?",o:["They did not like farming","Very few plants grow in the Arctic","They had no tools","They lived in a desert"],a:1,x:"The land is ice and snow, so few plants grow."},
+{q:"What were igloos made from?",o:["Cedar planks","Clay and stone","Blocks of snow and ice","Buffalo hides"],a:2,x:"Igloos were permanent homes made of snow and ice."},
+{q:"Why did the Inuit use seal skins for clothing?",o:["Seal skin is waterproof","Seal skin is cool","Seal skin is bright","It was easy to farm"],a:0,x:"Seal skins helped keep water out."},
+{q:"What did Inuit use polar bear skins for?",o:["Waterproof boats","Heavy, warm coats","Teepees","Cool summer clothes"],a:1,x:"Polar bear skins made heavy, warm coats."},
+{q:"American Indians living in the ______ region used cedar trees to build plank houses and canoes.",o:["Southwest","Plains","Northwest","Arctic"],a:2,x:"The Northwest had big cedar forests.",p:"plank"},
+{q:"Which region is best known for eating salmon from rivers?",o:["Plains","Northwest","Southwest","Arctic"],a:1,x:"Salmon was the most popular fish in the Northwest."},
+{q:"Why did Northwest people need clothing that repels water?",o:["It is very dry","It rains a lot","It is always snowing","They lived on a mountain top"],a:1,x:"It rains a lot in the Northwest."},
+{q:"How many families could live in a plank house?",o:["Only one","Several","None","Just two people"],a:1,x:"Plank houses were very large, so several families lived together."},
+{q:"American Indians living in the deserts of the ______ region had to learn to live without a lot of rain.",o:["Northeast","Southwest","Northwest","Arctic"],a:1,x:"The southern Southwest is hot, dry desert."},
+{q:"What is irrigation?",o:["A kind of house","Ditches that bring water to crops","A buffalo hunt","A type of clothing"],a:1,x:"Irrigation is when ditches are dug to get water to flow to a specific place.",p:"irrigation"},
+{q:"What were pueblos made from?",o:["Snow and ice","Buffalo hides","Stone, mud, and clay","Thatch and poles"],a:2,x:"Pueblos were multi-story homes of stone, mud, and clay, built into cliffs.",p:"pueblo"},
+{q:"Why did most Southwest people live near rivers?",o:["To be close to water","To find buffalo","To build igloos","To hunt whales"],a:0,x:"Water is hard to find in the dry Southwest."},
+{q:"Which crops did the Southwest people grow?",o:["Salmon and seals","Melons, beans, and corn","Only berries","Buffalo and horses"],a:1,x:"They were farmers who grew melons, beans, and corn."},
+{q:"Which clothing material came from sheep in the Southwest?",o:["Cotton","Wool","Cedar bark","Seal skin"],a:1,x:"Wool from sheep made warm clothes."},
+{q:"What was the main source of food on the Plains?",o:["Salmon","Seals","Buffalo","Melons"],a:2,x:"The buffalo was the main food of the Plains."},
+{q:"What does nomadic mean?",o:["Living in one village forever","Moving a lot to follow animals","Farming in the desert","Building with cedar"],a:1,x:"Plains tribes were nomadic. They moved to follow buffalo herds."},
+{q:"Why were teepees a good home for Plains people?",o:["They were made of snow","They were easy to pack up and move","They were built in cliffs","They floated on water"],a:1,x:"Teepees of poles and hides could be moved as people chased buffalo.",p:"teepee"},
+{q:"What does the land of the Great Plains look like?",o:["Flat and grassy with few trees","Covered in thick forest","Frozen and icy","Full of cliffs and pueblos"],a:0,x:"The Plains are flat, grassy, and windy."},
+{q:"Which sentence about the buffalo is true?",o:["Only the meat was used","Every part was used","Only the hide was used","It was not important"],a:1,x:"Plains people used every part of the buffalo for food, shelter, clothing, and tools."},
+{q:"How did native people living in the Northeast region use their environment for shelter?",o:["They used the buffalo for teepees.","They used the clay to make pueblos.","They used the ice and snow for igloos.","They used the trees to make longhouses."],a:3,x:"The Northeast is heavily forested, so longhouses were built from trees."},
+{q:"American Indians living in the ______ region used trees from the forests around them to build their longhouses.",o:["Southeast","Plains","Northeast","Arctic"],a:2,x:"Longhouses are a Northeast shelter.",p:"longhouse"},
+{q:"Why were the people of the Northeast called the Eastern Woodlands?",o:["They lived in the desert","They lived among many forests","They lived on ice","They lived in cliffs"],a:1,x:"The Northeast is heavily forested."},
+{q:"Which crops did people in the Northeast grow?",o:["Corn, squash, beans, and pumpkins","Only melons","Only berries","Rice and tea"],a:0,x:"The nice weather was perfect for growing those crops."},
+{q:"How did Northeast clothing change with the seasons?",o:["It never changed","Heavy furs in winter, lighter skins in summer","Cotton in winter","Only seal skin"],a:1,x:"Clothing varied by season."},
+{q:"In which region did American Indians build permanent houses called chickees like this one?",o:["Northwest","Plains","Southeast","Arctic"],a:2,x:"Chickees are open-sided homes in the Southeast.",p:"chickee"},
+{q:"Why were chickees built on poles?",o:["To keep out water and animals","To move them faster","To hide from buffalo","To catch fish"],a:0,x:"Poles keep the floor above wet ground and away from animals."},
+{q:"American Indians living in the ______ region used whitetail deer for food and clothing.",o:["Arctic","Plains","Southeast","Northwest"],a:2,x:"The whitetail deer was very important in the Southeast."},
+{q:"In wattle and daub, what is the daub?",o:["Branches and twigs","Mud and clay","Straw and leaves","Cedar planks"],a:1,x:"Wattle = branches and twigs. Daub = sticky mud and clay.",p:"wattle"},
+{q:"What is a thatch roof made of?",o:["Straw, leaves, and grasses woven together","Ice blocks","Buffalo hides","Clay bricks"],a:0,x:"A thatch roof keeps rain out."},
+{q:"Which region do we live in today?",o:["Arctic","Southeast","Plains","Northwest"],a:1,x:"The Southeast is where we live today."},
+{q:"American Indians have kept their cultures alive through oral history. What is oral history?",o:["taking pictures of the past","playing games from the past","retelling stories from the past","making objects about the past"],a:2,x:"Oral history means retelling stories. Many tribes did not have a written language."},
+{q:"In which region did the Inuit people live?",o:["Southwest","Arctic","Northeast","Plains"],a:1,x:"The Inuit lived in the Arctic."},
+{q:"Why do American Indians use music, art, and storytelling?",o:["To keep their histories and traditions alive","Only for fun","To hunt buffalo","To build houses"],a:0,x:"These traditions are passed down through the years."},
+{q:"What does indigenous mean?",o:["Brand new","The first people to live in a place","Someone who builds roads","A kind of animal"],a:1,x:"Indigenous people are the first people to live in a place."},
+{q:"Which statement is true?",o:["All American Indians are exactly the same","There are many different tribes and nations with different cultures","No American Indians live in the U.S. today","All tribes lived in teepees"],a:1,x:"Not all American Indians are the same, and they still live here today."},
+{q:"Which of these was NOT a permanent home?",o:["Igloo","Plank house","Teepee","Pueblo"],a:2,x:"Plains people were nomadic, so teepees were made to be moved."},
+{q:"Which region used irrigation ditches to bring water to crops?",o:["Northwest","Arctic","Southwest","Plains"],a:2,x:"The Southwest is dry, so people dug ditches to bring water.",p:"irrigation"},
+{q:"What is a culture?",o:["A shared way of life","A kind of house","A river","A mountain"],a:0,x:"People who work together to survive share foods, tools, languages, and customs."},
+{q:"Which house is this, and where was it used?",o:["Igloo, Arctic","Pueblo, Southwest","Plank house, Northwest","Teepee, Plains"],a:0,x:"Igloos were made of snow and ice in the Arctic.",p:"igloo"}
+];
+const detective=[["igloo","arctic","Snow and ice blocks! The Arctic is freezing, and ice and snow were the materials all around."],["plank","northwest","Cedar boards from the big Northwest forests. Plank houses were very large and shared by several families."],["pueblo","southwest","Stone, mud, and clay in the dry Southwest. Many were built into cliffs near water sources."],["teepee","plains","Poles and buffalo hides. It was easy to pack up and move with the herds."],["longhouse","northeast","Built from forest trees with a dome-shaped roof, and several families lived inside."],["chickee","southeast","Open sides let in cool air, poles keep out water, and the thatch roof keeps out rain."],["wattle","southeast","Wattle (branches and twigs) plus daub (mud and clay), often closer to the mountains in the Southeast."],["irrigation","southwest","Ditches carrying river water to fields. The Southwest is dry, so farmers had to bring the water."]];
+const memPairs=[["Arctic","Igloo"],["Northwest","Plank house"],["Southwest","Pueblo"],["Plains","Teepee"],["Northeast","Longhouse"],["Southeast","Chickee"],["Irrigation","Ditches for water"],["Oral history","Retelling stories"]];
+const checklist=["I can find all 6 regions on a map","I can tell the shelter used in each region","I know the main foods of each region","I know why each region needed its kind of home (the problem and the solution)","I can compare two regions (3 same, 3 different)","I know what oral history means and how American Indians share culture today"];
+const sections=[['home','🏠 Home'],['learn','📖 Learn'],['map','🗺️ Map'],['flashcards','🃏 Cards'],['match','🔗 Match'],['sort','🧺 Sort'],['blanks','✏️ Fill-In'],['detective','🔍 Detective'],['compare','⚖️ Compare'],['quiz','🧠 Quiz'],['memory','🧩 Memory'],['boss','🏆 Boss']];
+const starPoints={flashcards:5,match:5,map:5,sort:5,blanks:5,detective:5,compare:5,quiz:5,memory:5,boss:10};
+const TOTAL=Object.values(starPoints).reduce((a,b)=>a+b,0);
+/* ---------- HELPERS ---------- */
+const $=id=>document.getElementById(id);
+const shuffle=a=>{let b=[...a];for(let i=b.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+const el=(t,c,h)=>{let e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
+const store={get(k,d){try{let v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let completed=new Set(store.get('ai4_done',[]).filter(k=>starPoints[k]));
+function burst(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;for(let i=0;i<22;i++){let c=el('span','confetti',['⭐','🌟','🎉','🌿'][i%4]);c.style.left=Math.random()*100+'vw';c.style.animationDelay=Math.random()*.6+'s';document.body.append(c);setTimeout(()=>c.remove(),3200)}}
+function refreshStars(){let s=[...completed].reduce((n,k)=>n+(starPoints[k]||0),0);$('stars').textContent=`⭐ Stars earned: ${s} / ${TOTAL}`;let p=Math.round(s/TOTAL*100);$('homebar').style.width=p+'%';$('homebar').textContent=p+'%';$('badges').innerHTML=[...completed].map(k=>`<span class="tag">⭐ ${sections.find(x=>x[0]===k)?.[1]||k} complete</span>`).join('')}
+function award(key){if(completed.has(key))return;completed.add(key);store.set('ai4_done',[...completed]);refreshStars();burst()}
+function go(id){document.querySelectorAll('.section').forEach(e=>e.classList.toggle('active',e.id===id));document.querySelectorAll('nav button').forEach(e=>e.classList.toggle('active',e.dataset.go===id));speechSynthesis&&speechSynthesis.cancel&&speechSynthesis.cancel();window.scrollTo({top:0,behavior:'smooth'})}
+sections.forEach(([id,name])=>{let b=el('button',null,name);b.dataset.go=id;b.onclick=()=>go(id);$('nav').append(b);if(id!=='home'){let t=el('button','tile',`<span>${name.split(' ')[0]}</span>${name.substring(name.indexOf(' ')+1)}`);t.onclick=()=>go(id);$('tiles').append(t)}});
+document.querySelector('nav button').classList.add('active');
+const nameIn=$('nameinput');nameIn.value=store.get('ai4_name','');nameIn.oninput=()=>store.set('ai4_name',nameIn.value);
+const ticks=store.get('ai4_check',[]);checklist.forEach((t,i)=>{let l=el('label','check');let c=el('input');c.type='checkbox';c.checked=!!ticks[i];c.onchange=()=>{ticks[i]=c.checked;store.set('ai4_check',ticks)};l.append(c,document.createTextNode(t));$('checklist').append(l)});
+/* ---------- LEARN ---------- */
+const tabs=[['intro','🌎 Intro'],...KEYS.map(k=>[k,R[k].emoji+' '+R[k].name]),['today','🎨 Today'],['cheat','📋 Cheat Sheet']];
+let curTab='intro';
+function learnHTML(t){
+ if(t==='intro')return `<h3>Meet the First Americans</h3><div class="story">Picture how North America looked over 500 years ago. Take away the towns, cities, buildings, highways, and roads. Now let's meet the first Americans, the <b>Indigenous</b> people. <b>Indigenous</b> means the first people to live in a place. Some call them <b>American Indians</b>.<br><br>They lived in different environments, including forests, deserts, and plains. Each group, or <b>tribe</b>, <b>adapted</b> (adjusted) to its environment. Working together to survive created a shared <b>culture</b>, or way of life, in each region: similar foods, clothing, tools, shelters, and languages.</div><div class="tip">💡 <b>Big Idea:</b> The <b>environment</b> decides what people can eat, wear, and build. Each region had a <b>problem</b> and people found a clever <b>solution</b>!</div><div class="tip">🤝 Not all American Indians are the same. There are many different tribes and nations, and many American Indians live in the United States today. This unit is about life <b>before Europeans arrived</b>.</div><h3>The 6 Regions</h3><div>${KEYS.map(k=>`<span class="chip">${R[k].emoji} ${R[k].name}</span>`).join('')}</div><p class="small">Memory trick: the <b>Arctic</b> is at the very top, near the North Pole. The <b>Plains</b> are in the middle. The <b>Southeast</b> is us!</p>`;
+ if(t==='today')return `<h3>American Indians Today: Music, Art, and Storytelling</h3><div class="story">American Indians are still part of America today! Historians use <b>artifacts</b> (objects) to learn about the past. American Indians have used <b>music</b>, <b>art</b>, and <b>storytelling</b> for hundreds of years to keep their histories and traditions alive.</div><div class="facts"><div class="fact"><b>🥁 Music</b>Drums and other instruments encouraged dancing, sometimes fun and sometimes serious. Music and dances have been passed down and are still performed by tribes today.</div><div class="fact"><b>🎨 Art</b>Paintings show ceremonies, animal symbols, and clothing. Today, Native artists paint to tell stories of their families' past and their lives now. Sewing and pottery are art too. Respect for the environment is often a big theme.</div><div class="fact"><b>📚 Storytelling</b>Oral history is retelling stories from the past. It matters because many tribes did not have a written language. Today, American Indian authors write stories, books, poems, and plays.</div></div><div class="tip">🎯 <b>Test tip:</b> Oral history = <b>retelling stories from the past</b>.</div>`;
+ if(t==='cheat')return `<h3>Big Ideas at a Glance</h3><div style="overflow-x:auto"><table><tr><th>Region</th><th>Environment</th><th>Food</th><th>Clothing</th><th>Shelter</th></tr>${KEYS.map(k=>`<tr><th>${R[k].emoji} ${R[k].name}</th><td>${R[k].envS}</td><td>${R[k].foodS}</td><td>${R[k].clothS}</td><td>${R[k].shelS}<br><b>${R[k].home}</b></td></tr>`).join('')}</table></div>`;
+ let r=R[t];
+ return `<h3 style="margin-top:0">${r.emoji} ${r.name}: ${r.who.charAt(0).toUpperCase()+r.who.slice(1)}</h3><div class="grid2"><div class="art">${ART[r.art]}<p>${r.shelterName}</p></div><div class="story">${r.where}</div></div><div class="facts"><div class="fact"><b>🌤️ Environment</b>${r.env}</div><div class="fact"><b>🍽️ Food</b>${r.food}</div><div class="fact"><b>👕 Clothing</b>${r.clothing}</div><div class="fact"><b>🏠 Shelter</b>${r.shelter}</div></div><h3>🧩 Problem → Solution</h3><div class="ps"><div class="p"><b>Problem</b><br>${r.problem}</div><div class="arrow">➡️</div><div class="s"><b>Solution</b><br>${r.solution}</div></div>${t==='southeast'?`<div class="grid2"><div class="art">${ART.wattle}<p>Wattle and daub</p></div><div class="story"><b>Remember:</b> chickees are near the <b>coast</b> (open sides, on poles). Wattle and daub homes are closer to the <b>mountains</b>.</div></div>`:''}`;
+}
+function renderLearn(){$('subtabs').innerHTML='';tabs.forEach(([id,n])=>{let b=el('button',id===curTab?'active':'',n);b.onclick=()=>{curTab=id;speechSynthesis.cancel();renderLearn()};$('subtabs').append(b)});$('learnbody').innerHTML=learnHTML(curTab)}
+renderLearn();
+$('speak').onclick=()=>{if(!('speechSynthesis' in window)){alert('Read-aloud is not available on this device.');return}speechSynthesis.cancel();let t=$('learnbody').innerText.replace(/[➡️]/g,' then ');let u=new SpeechSynthesisUtterance(t);u.rate=.9;speechSynthesis.speak(u)};
+$('stopspeak').onclick=()=>{'speechSynthesis' in window&&speechSynthesis.cancel()};
+/* ---------- MAP ---------- */
+const mapPaths={arctic:'M120 30L680 30L720 90L640 130L560 120L440 135L300 120L180 135L100 100Z',northwest:'M100 100L180 135L300 120L300 270L230 330L160 300L120 220L90 160Z',southwest:'M160 300L230 330L300 270L360 270L360 330L520 330L520 400L440 430L380 440L300 450L220 420L180 380Z',plains:'M300 120L440 135L520 150L520 330L360 330L360 270L300 270Z',northeast:'M440 135L560 120L640 130L720 90L740 170L660 250L580 250L520 230L520 150Z',southeast:'M520 230L580 250L660 250L650 330L690 440L650 470L610 410L520 400Z'};
+const mapCenters={arctic:[400,82],northwest:[195,205],southwest:[340,385],plains:[410,230],northeast:[630,175],southeast:[590,335]};
+const mapNum={plains:1,southeast:2,northwest:3,northeast:4,arctic:5,southwest:6};
+(function(){let s=`<rect width="800" height="520" fill="#cfe9f7"/><text x="30" y="500" font-size="15" fill="#4b7a96" font-weight="700">Pacific Ocean</text><text x="650" y="500" font-size="15" fill="#4b7a96" font-weight="700">Atlantic Ocean</text><text x="400" y="495" font-size="14" fill="#4b7a96" font-weight="700">Gulf of Mexico</text>`;
+ KEYS.forEach(k=>{s+=`<path class="reg" data-k="${k}" d="${mapPaths[k]}" fill="${R[k].color}" tabindex="0" role="button" aria-label="${R[k].name} region"/>`});
+ KEYS.forEach(k=>{let [x,y]=mapCenters[k];s+=`<text class="lab" x="${x}" y="${y}">${R[k].emoji} ${R[k].name}</text>`});
+ s+=`<text x="740" y="40" font-size="30" text-anchor="middle">🧭</text>`;$('mapsvg').innerHTML=s})();
+let mapMode='explore',mapOrder=[],mapIdx=0,mapMiss=0;
+function showRegion(k){let r=R[k];document.querySelectorAll('.reg').forEach(p=>p.classList.toggle('sel',p.dataset.k===k));$('mapinfo').innerHTML=`<b>${r.emoji} ${r.name}</b> (${r.who}). <br>🏠 ${r.shelterName}. 🍽️ ${r.foodS}.<br>🧩 ${r.problem} → ${r.solution}`}
+function mapClick(k){if(mapMode==='explore'){showRegion(k);return}
+ if(k===mapOrder[mapIdx]){mapIdx++;$('mapinfo').textContent=`✅ Yes! That is the ${R[k].name}.`;if(mapIdx>=mapOrder.length){mapMode='explore';$('mapsvg').classList.remove('hide-labels');$('maptarget').textContent='';$('mapinfo').innerHTML=`🎉 You found all 6 regions with ${mapMiss} wrong ${mapMiss===1?'tap':'taps'}! ${mapMiss<=3?'Star earned!':'Try again with fewer misses to earn the star.'}`;if(mapMiss<=3)award('map')}else $('maptarget').textContent=`Find the ${R[mapOrder[mapIdx]].name.toUpperCase()} region`}
+ else{mapMiss++;let p=document.querySelector(`.reg[data-k="${k}"]`);p.classList.remove('flashbad');void p.getBoundingClientRect();p.classList.add('flashbad');$('mapinfo').textContent=`❌ That is the ${R[k].name}. Look again for the ${R[mapOrder[mapIdx]].name}!`}}
+$('mapsvg').addEventListener('click',e=>{let p=e.target.closest('.reg');if(p)mapClick(p.dataset.k)});
+$('mapsvg').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){let p=e.target.closest('.reg');if(p){e.preventDefault();mapClick(p.dataset.k)}}});
+$('mapchallenge').onclick=()=>{mapMode='quiz';mapOrder=shuffle(KEYS);mapIdx=0;mapMiss=0;document.querySelectorAll('.reg').forEach(p=>p.classList.remove('sel'));$('mapsvg').classList.add('hide-labels');$('maptarget').textContent=`Find the ${R[mapOrder[0]].name.toUpperCase()} region`;$('mapinfo').textContent='Names are hidden. Tap the right region! (Up to 3 misses to earn the star.)'};
+$('mapexplore').onclick=()=>{mapMode='explore';$('mapsvg').classList.remove('hide-labels');$('maptarget').textContent='';$('mapinfo').textContent='Tap a region on the map to start exploring.'};
+/* ---------- FLASHCARDS ---------- */
+let deck=[...flashData],fi=0,flipped=false,seen=new Set();
+function renderFlash(){let d=deck[fi];$('flash').textContent=flipped?d[1]:d[0];$('flash').classList.toggle('back',flipped);$('flashcount').textContent=`Card ${fi+1} of ${deck.length} • ${flipped?'Answer':'Question'} • Seen answers: ${seen.size}/${deck.length}`}
+function flip(){flipped=!flipped;if(flipped){seen.add(deck[fi][0]);if(seen.size===deck.length)award('flashcards')}renderFlash()}
+$('flash').onclick=flip;$('flash').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}};
+$('prev').onclick=()=>{fi=(fi-1+deck.length)%deck.length;flipped=false;renderFlash()};$('next').onclick=()=>{fi=(fi+1)%deck.length;flipped=false;renderFlash()};$('shuffle').onclick=()=>{deck=shuffle(deck);fi=0;flipped=false;renderFlash()};renderFlash();
+/* ---------- MATCH ---------- */
+let selection=null,matched=new Set();
+function matchRender(){selection=null;matched=new Set();$('left').innerHTML='';$('right').innerHTML='';
+ for(let [side,items] of [['left',shuffle(pairs.map((p,i)=>({id:i,text:p[0]})))],['right',shuffle(pairs.map((p,i)=>({id:i,text:p[1]})))]])items.forEach(item=>{let b=el('button','match-item');b.textContent=item.text;b.dataset.id=item.id;b.onclick=()=>{if(matched.has(item.id))return;
+  if(side==='left'){selection=item.id;document.querySelectorAll('#left button').forEach(x=>x.classList.remove('selected'));b.classList.add('selected')}
+  else if(selection!==null){if(selection===item.id){matched.add(item.id);document.querySelectorAll(`.match-item[data-id="${item.id}"]`).forEach(x=>{x.classList.remove('selected');x.classList.add('done')});selection=null;$('matchstat').textContent=`Matched: ${matched.size} / ${pairs.length}`;if(matched.size===pairs.length){$('matchstat').textContent='🎉 All matched!';award('match')}}else $('matchstat').textContent='Not a match. Try again!'}
+  else $('matchstat').textContent='Pick a word on the left first.'};$(side).append(b)});
+ $('matchstat').textContent=`Matched: 0 / ${pairs.length}`}
+$('matchreset').onclick=matchRender;matchRender();
+/* ---------- SORT ---------- */
+let sortSel=null,sortLeft=[];
+function renderSort(){sortSel=null;sortLeft=shuffle(clues).slice(0,12);$('sortfeedback').textContent='Pick a clue to begin.';
+ $('buckets').innerHTML='';KEYS.forEach(k=>{let b=el('button','bucket',`${R[k].emoji} ${R[k].name}<small></small>`);b.style.background=R[k].color;b.dataset.k=k;b.onclick=()=>dropClue(k);$('buckets').append(b)});drawClues()}
+function drawClues(){$('cluebox').innerHTML='';sortLeft.forEach((c,i)=>{let b=el('button','clue'+(sortSel===i?' selected':''));b.textContent=c[0];b.onclick=()=>{sortSel=i;drawClues();$('sortfeedback').textContent='Now tap the region where this clue belongs.'};$('cluebox').append(b)})}
+function dropClue(k){if(sortSel===null){$('sortfeedback').textContent='Pick a clue first!';return}let c=sortLeft[sortSel];
+ if(c[1]===k){let sm=document.querySelector(`.bucket[data-k="${k}"] small`);sm.innerHTML+=`✔ ${c[0]}<br>`;sortLeft.splice(sortSel,1);sortSel=null;$('sortfeedback').textContent='✅ Correct!';drawClues();if(!sortLeft.length){$('sortfeedback').textContent='🎉 All sorted! Great detective work!';$('cluebox').innerHTML='';award('sort')}}
+ else{$('sortfeedback').textContent=`❌ Not the ${R[k].name}. Think about the environment: ${R[k].problem}`}}
+$('sortreset').onclick=renderSort;renderSort();
+/* ---------- BLANKS ---------- */
+function renderBlanks(){$('blanksarea').innerHTML='';blanks.forEach(([s,a],i)=>{let d=el('div','blank');let [x,y]=s.split('______');d.append(document.createTextNode(`${i+1}. ${x}`));let inp=el('input');inp.setAttribute('aria-label','Answer '+(i+1));inp.dataset.answer=a.join('|');inp.autocomplete='off';inp.autocapitalize='off';inp.spellcheck=false;d.append(inp,document.createTextNode(y));$('blanksarea').append(d)});$('blanksfeedback').classList.add('hidden')}
+$('blanksreset').onclick=renderBlanks;
+$('blankscheck').onclick=()=>{let c=0;document.querySelectorAll('.blank input').forEach(inp=>{let v=inp.value.trim().toLowerCase().replace(/\s+/g,' ');let ok=inp.dataset.answer.split('|').includes(v);inp.classList.toggle('good',ok);inp.classList.toggle('bad',!ok);if(ok)c++});let f=$('blanksfeedback');f.classList.remove('hidden');f.textContent=`${c} / ${blanks.length} correct. ${c===blanks.length?'🎉 Excellent!':'Fix the red boxes and check again. Peek at the Learn page if you need a hint!'}`;if(c===blanks.length)award('blanks')};renderBlanks();
+/* ---------- QUIZ ENGINE ---------- */
+function runQuiz(target,pick,mode,need){let data,idx,score,missed;const area=$(target+'area'),bar=$(target+'bar');
+ function start(){data=pick();idx=0;score=0;missed=[];render()}
+ function render(){let pct=Math.round(idx/data.length*100);bar.style.width=pct+'%';bar.textContent=pct+'%';if(idx>=data.length){finish();return}
+  let d=data[idx],opts=shuffle(d.o.map((t,i)=>({t,ok:i===d.a})));area.innerHTML='';
+  let h=el('h3');h.textContent=`Question ${idx+1} of ${data.length}: ${d.q}`;area.append(h);
+  if(d.p){area.append(el('div','art',ART[d.p]));area.lastChild.style.maxWidth='320px';area.lastChild.style.margin='0 auto 10px'}
+  let fb=el('div','feedback hidden');let next=el('button','btn hidden','Next →');next.onclick=()=>{idx++;render()};
+  opts.forEach(o=>{let b=el('button','option');b.textContent=o.t;b.onclick=()=>{area.querySelectorAll('.option').forEach((x,j)=>{x.disabled=true;x.classList.toggle('correct',opts[j].ok);x.classList.toggle('wrong',x===b&&!o.ok)});if(o.ok)score++;else missed.push(d);fb.textContent=(o.ok?'✅ Correct! ':'💡 Keep learning! ')+d.x;fb.classList.remove('hidden');next.classList.remove('hidden');next.focus()};area.append(b)});
+  area.append(fb,next)}
+ function finish(){bar.style.width='100%';bar.textContent='100%';let pct=Math.round(score/data.length*100),pass=score/data.length>=need;
+  let nm=(nameIn.value||'').trim()||'our outstanding Grade 3 Trail Explorer';
+  let cert=mode==='boss'&&pass?`<div class="cert"><h2>🌎 Certificate of Trail Mastery</h2><p>Presented to <b style="font-size:1.4rem">${nm.replace(/[<>&]/g,'')}</b></p><p>For knowing the six American Indian regions, how people used their environment for food, clothing, and shelter, and how American Indian cultures live on today.</p><p>⭐ Score: ${pct}% • ${new Date().toLocaleDateString()}</p></div><button class="btn gold noprint" onclick="document.getElementById('boss').classList.add('printme');window.print();document.getElementById('boss').classList.remove('printme')">🖨️ Print Certificate</button>`:'';
+  let rev=missed.length?`<div class="feedback" style="text-align:left"><b>Review these:</b><br>${missed.map(m=>'• '+m.q.replace(/</g,'&lt;')+' <b>→ '+m.o[m.a]+'</b>').join('<br>')}</div>`:'';
+  area.innerHTML=`<div class="center"><h2>${mode==='boss'&&pass?'🏆 Trail Master!':pass?'🎉 Challenge Complete!':'Almost there!'}</h2><p style="font-size:1.4rem">Score: <b>${score} / ${data.length}</b> (${pct}%)</p>${cert}${!pass?`<p>Review the Learn page, then try again. Reach ${Math.round(need*100)}% to earn your star.</p>`:''}${rev}<button class="btn" id="${target}again">Try Again (new questions)</button></div>`;
+  $(target+'again').onclick=start;if(pass)award(mode)}
+ start()}
+runQuiz('quiz',()=>shuffle(bank).slice(0,15),'quiz',.8);runQuiz('boss',()=>shuffle(bank).slice(0,10),'boss',.8);
+/* ---------- DETECTIVE ---------- */
+(function(){let list,idx,score;const area=$('detarea'),bar=$('detbar');
+ function start(){list=shuffle(detective);idx=0;score=0;render()}
+ function render(){let pct=Math.round(idx/list.length*100);bar.style.width=pct+'%';bar.textContent=pct+'%';
+  if(idx>=list.length){let pass=score>=6;area.innerHTML=`<div class="center"><h2>${pass?'🕵️ Super Detective!':'Keep investigating!'}</h2><p style="font-size:1.4rem">Score: <b>${score} / ${list.length}</b></p>${pass?'':'<p>Get 6 or more to earn the star.</p>'}<button class="btn" id="detagain">Play Again</button></div>`;$('detagain').onclick=start;if(pass)award('detective');return}
+  let [art,key,why]=list[idx];area.innerHTML='';let h=el('h3');h.textContent=`Artifact ${idx+1} of ${list.length}: Which region used this?`;area.append(h);
+  let p=el('div','art',ART[art]);p.style.maxWidth='340px';p.style.margin='0 auto 12px';area.append(p);
+  let row=el('div','center'),fb=el('div','feedback hidden'),next=el('button','btn hidden','Next →');next.onclick=()=>{idx++;render()};
+  shuffle(KEYS).forEach(k=>{let b=el('button','btn');b.textContent=R[k].emoji+' '+R[k].name;b.onclick=()=>{row.querySelectorAll('button').forEach(x=>x.disabled=true);let ok=k===key;if(ok)score++;b.style.background=ok?'#2d9669':'#c94b47';fb.textContent=(ok?'✅ Yes! ':`❌ It belongs to the ${R[key].name}. `)+why;fb.classList.remove('hidden');next.classList.remove('hidden');next.focus()};row.append(b)});
+  area.append(row,fb,next)}
+ start()})();
+/* ---------- COMPARE ---------- */
+const tagIn=(t,k)=>t[2].includes(k);
+function fillSel(s,v){s.innerHTML=KEYS.map(k=>`<option value="${k}">${R[k].emoji} ${R[k].name}</option>`).join('');s.value=v}
+fillSel($('selA'),'northwest');fillSel($('selB'),'plains');
+function renderCompare(){let a=$('selA').value,b=$('selB').value;if(a===b){$('cmpout').innerHTML='<div class="feedback">Pick two different regions to compare.</div>';return}
+ let A=R[a],B=R[b];let same=tags.filter(t=>tagIn(t,a)&&tagIn(t,b)&&!['skins','hunting'].includes(t[0])),onlyA=tags.filter(t=>tagIn(t,a)&&!tagIn(t,b)),onlyB=tags.filter(t=>tagIn(t,b)&&!tagIn(t,a));
+ const li=(arr,n)=>arr.slice(0,n).map(t=>`<li>${t[1]}</li>`).join('')||'<li>(Look at the table above!)</li>';
+ let skinsNote=`<li>Both hunted animals and used animal skins for clothing</li>`;
+ $('cmpout').innerHTML=`<div style="overflow-x:auto"><table><tr><th></th><th style="background:${A.color}">${A.emoji} ${A.name}</th><th style="background:${B.color}">${B.emoji} ${B.name}</th></tr><tr><th>Environment</th><td>${A.envS}</td><td>${B.envS}</td></tr><tr><th>Food</th><td>${A.foodS}</td><td>${B.foodS}</td></tr><tr><th>Clothing</th><td>${A.clothS}</td><td>${B.clothS}</td></tr><tr><th>Shelter</th><td>${A.shelS}</td><td>${B.shelS}</td></tr><tr><th>Home type</th><td>${A.home}</td><td>${B.home}</td></tr></table></div><div class="grid3" style="margin-top:12px"><div class="fact"><b>Only ${A.name}</b><ul>${li(onlyA,3)}</ul></div><div class="fact" style="background:#eaf5e8"><b>✅ Same (both)</b><ul>${skinsNote}${li(same,2)}</ul></div><div class="fact"><b>Only ${B.name}</b><ul>${li(onlyB,3)}</ul></div></div>`}
+$('selA').onchange=$('selB').onchange=renderCompare;renderCompare();
+let vround=null;
+function newVenn(){let A,B,s;for(let tries=0;tries<80;tries++){let x=shuffle(KEYS);A=x[0];B=x[1];let both=tags.filter(t=>tagIn(t,A)&&tagIn(t,B)),oa=tags.filter(t=>tagIn(t,A)&&!tagIn(t,B)),ob=tags.filter(t=>tagIn(t,B)&&!tagIn(t,A));if(both.length>=2&&oa.length>=2&&ob.length>=2){s=shuffle([...shuffle(both).slice(0,2).map(t=>[t,'both']),...shuffle(oa).slice(0,2).map(t=>[t,'A']),...shuffle(ob).slice(0,2).map(t=>[t,'B'])]);break}}
+ vround={A,B,s,score:0,done:0};let area=$('vennarea');area.innerHTML=`<h3 class="center">${R[A].emoji} ${R[A].name} vs. ${R[B].emoji} ${R[B].name}</h3>`;
+ s.forEach(([t,ans],i)=>{let d=el('div','stmt');let p=el('p');p.textContent=`They ${t[1]}.`;let row=el('div','row');
+  [['A','Only '+R[A].name],['both','Both'],['B','Only '+R[B].name]].forEach(([v,lab])=>{let b=el('button');b.textContent=lab;b.onclick=()=>{row.querySelectorAll('button').forEach(x=>x.disabled=true);let ok=v===ans;if(ok)vround.score++;b.classList.add(ok?'correct':'wrong');if(!ok)[...row.children][['A','both','B'].indexOf(ans)].classList.add('correct');vround.done++;if(vround.done===6){let f=el('div','feedback',vround.score>=5?`🎉 ${vround.score}/6! Great comparing!`:`${vround.score}/6. Look at the Cheat Sheet and try a new round. You need 5 for the star.`);area.append(f);if(vround.score>=5)award('compare')}};row.append(b)});
+  d.append(p,row);area.append(d)})}
+$('vennnew').onclick=newVenn;newVenn();
+/* ---------- MEMORY ---------- */
+let mem=[],open=[],found=new Set(),tries=0,lock=false;
+function renderMemory(){mem=shuffle(memPairs.flatMap((p,i)=>[{id:i,text:p[0]},{id:i,text:p[1]}]));open=[];found=new Set();tries=0;lock=false;$('memorygrid').innerHTML='';
+ mem.forEach((c,i)=>{let b=el('button','mem','?');b.setAttribute('aria-label','Hidden card '+(i+1));b.onclick=()=>{if(lock||found.has(c.id)||open.includes(i))return;open.push(i);b.classList.add('open');b.textContent=c.text;
+  if(open.length===2){tries++;let [a,z]=open;if(mem[a].id===mem[z].id){found.add(c.id);open=[];document.querySelectorAll('.mem').forEach((e,k)=>{if(mem[k].id===c.id)e.classList.add('done')});if(found.size===memPairs.length)award('memory')}
+   else{lock=true;setTimeout(()=>{for(let j of [a,z]){let e=$('memorygrid').children[j];e.textContent='?';e.classList.remove('open')}open=[];lock=false},900)}}
+  $('memstat').textContent=`Tries: ${tries} | Pairs: ${found.size} / ${memPairs.length}`};$('memorygrid').append(b)});
+ $('memstat').textContent=`Tries: 0 | Pairs: 0 / ${memPairs.length}`}
+$('memreset').onclick=renderMemory;renderMemory();refreshStars();
+</script></body></html>
